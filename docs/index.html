@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lorenzo - 18° Compleanno</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-overlay"></div>
+    
+    <!-- Header Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="title">Lorenzo</h1>
+            <div class="age-badge">18</div>
+            <p class="subtitle">Una serata indimenticabile</p>
+            <div class="scroll-indicator">
+                <span>Scorri per la disposizione</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+            </div>
+        </div>
+        <div class="golden-particles"></div>
+    </header>
+
+    <!-- Seating Map Section -->
+    <section class="seating-section">
+        <div class="container">
+            <h2 class="section-title">Disposizione dei Tavoli</h2>
+            <p class="section-subtitle">Trova il tuo posto per festeggiare insieme!</p>
+            
+            <div class="seating-map">
+                <!-- Tables Container -->
+                <div class="tables-container">
+                    <!-- Row 1 -->
+                    <div class="table-row">
+                        <div class="table" data-capacity="6" data-table="family">
+                            <div class="table-inner">
+                                <h3 class="table-name">FAMILY</h3>
+                                <!-- <div class="capacity-badge">6</div> -->
+                            </div>
+                        </div>
+
+                        <div class="table" data-capacity="8" data-table="soccer">
+                            <div class="table-inner">
+                                <h3 class="table-name">SOCCER</h3>
+                                <!-- <div class="capacity-badge">8</div> -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Row 2 -->
+                    <div class="table-row">
+                        <div class="table" data-capacity="8" data-table="salento">
+                            <div class="table-inner">
+                                <h3 class="table-name">SALENTO</h3>
+                                <!-- <div class="capacity-badge">8</div> -->
+                            </div>
+                        </div>
+
+                        <div class="table table-featured" data-capacity="8" data-table="ercafa">
+                            <div class="table-inner">
+                                <h3 class="table-name">ER CAFA</h3>
+                                <!-- <div class="capacity-badge">8</div> -->
+                            </div>
+                        </div>
+
+                        <div class="table" data-capacity="6" data-table="oldschool">
+                            <div class="table-inner">
+                                <h3 class="table-name">OLD SCHOOL</h3>
+                                <!-- <div class="capacity-badge">6</div> -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Row 3 -->
+                    <div class="table-row">
+                        <div class="table" data-capacity="8" data-table="salento">
+                            <div class="table-inner">
+                                <h3 class="table-name">SALENTO</h3>
+                                <!-- <div class="capacity-badge">8</div> -->
+                            </div>
+                        </div>
+
+                        <div class="table" data-capacity="6" data-table="class">
+                            <div class="table-inner">
+                                <h3 class="table-name">CLASS</h3>
+                                <!-- <div class="capacity-badge">10</div> -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p class="footer-text">Buon 18° Compleanno Lorenzo! 🎉</p>
+            <p class="footer-date">10 Ottobre 2025 • Made with ❤️ by <a href="https://antonioberna.github.io">Antonio Bernardini</a></p>
+        </div>
+    </footer>
+
+    <!-- Popup per visualizzare i nomi delle persone -->
+    <div id="tablePopup" class="popup-overlay">
+        <div class="popup-content">
+            <div class="popup-header">
+                <h3 id="popupTableName">Nome Tavolo</h3>
+                <button class="close-popup" id="closePopup">&times;</button>
+            </div>
+            <div class="popup-body">
+                <div class="guests-list" id="guestsList">
+                    <!-- Lista dei nomi verrà inserita dinamicamente -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
